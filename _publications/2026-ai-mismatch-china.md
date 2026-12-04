@@ -5,6 +5,7 @@ authors: "Hang Yu, Hongbo Li, Dandan Zhang, Runbo Zhang, Qiang Li"
 venue: "**China Economic Quarterly** (经济学季刊), 26(3): 874–894 (in Chinese)"
 year: 2026
 category: published_cn
+sort_order: 1
 pdf_en: /files/publications/2026-ai-mismatch-EN.pdf
 pdf_en_label: "English version"
 pdf_cn: /files/working-papers/2026-wp-ai-mismatch.pdf

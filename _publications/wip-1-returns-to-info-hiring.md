@@ -4,9 +4,9 @@ authors: "James Allen IV, João Manuel, James Riddell IV, Tanya Rosenblat, Dean 
 status: "Manuscript available upon request. Funded by International Growth Centre MOZ-25001, 2025–2026"
 year: 2025
 category: wip
-sort_order: 2
+sort_order: 1
 registry2: https://www.socialscienceregistry.org/trials/11630
 registry2_label: AEA registry
-description: "How should community health workers be selected? This randomized experiment across 59 neighborhoods in Mozambique varies the information available to hiring committees — from minimal qualifications, to interviews, to full trial-period performance — and measures impacts on HIV testing and ART refills using clinic records. By treating frontline hiring as a screening problem under information constraints, the study directly links supply-side labor selection mechanisms to service delivery quality, moving from diagnosing implementation biases to improving the personnel systems that produce them."
+description: "How does information available during recruitment affect the selection of community health promoters and the delivery of health services? A randomized study in Mozambique varies whether hiring committees select candidates using basic qualifications, interviews, or performance during a trial period. The project links recruitment decisions to measures of health-promoter performance and clinic records of HIV testing and antiretroviral treatment refills. It examines how screening tools can help public-health programs recruit effective frontline workers."
 image: /images/papers/hiring.jpg
 ---

@@ -4,6 +4,7 @@ authors: "Hang Yu"
 venue: "**Journal of Development Economics**, 161: 103035"
 year: 2023
 category: published
+sort_order: 2
 pdf: /files/publications/2023-stigma-hiv-testing.pdf
 media: https://voxdev.org/topic/health/people-dont-realise-social-stigma-around-hivaids-falling-so-let-them-know
 media_label: VoxDev article

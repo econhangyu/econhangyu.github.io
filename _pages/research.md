@@ -9,14 +9,14 @@ I study how behavioral constraints and program delivery shape economic outcomes 
 ## Peer-Reviewed Journal Articles
 
 <ol class="pub-list">
-{% assign pubs = site.publications | where: "category", "published" | sort: "year" | reverse %}
+{% assign pubs = site.publications | where: "category", "published" | sort: "sort_order" %}
 {% for post in pubs %}{% include publication-entry.html post=post %}{% endfor %}
 </ol>
 
 ### In Chinese
 
 <ol class="pub-list pub-list-secondary">
-{% assign pubs_cn = site.publications | where: "category", "published_cn" | sort: "year" | reverse %}
+{% assign pubs_cn = site.publications | where: "category", "published_cn" | sort: "sort_order" %}
 {% for post in pubs_cn %}{% include publication-entry.html post=post %}{% endfor %}
 </ol>
 

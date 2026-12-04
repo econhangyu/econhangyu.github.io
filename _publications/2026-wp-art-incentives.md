@@ -4,7 +4,7 @@ authors: "Hang Yu ⓡ Jared Stolove ⓡ Dean Yang ⓡ James Riddell IV ⓡ Arlet
 venue: "Working paper"
 year: 2026
 category: working
-sort_order: 2
+sort_order: 1
 status: "In submission"
 pdf: /files/working-papers/2026-wp-art-incentives.pdf
 pdf_main: /files/working-papers/2026-wp-art-incentives-nber.pdf

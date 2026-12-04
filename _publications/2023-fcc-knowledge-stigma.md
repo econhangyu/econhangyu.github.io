@@ -4,6 +4,7 @@ authors: "Dean Yang, James Allen IV, Arlete Mahumane, James Riddell IV, Hang Yu"
 venue: "**Journal of Development Economics**, 160: 102958"
 year: 2023
 category: published
+sort_order: 3
 pdf: /files/publications/2023-fcc-knowledge-stigma.pdf
 replication: https://www.openicpsr.org/openicpsr/project/183866/version/V1/view
 media: https://voxdev.org/topic/health/community-health-programmes-and-hivaids-outcomes-mozambique
