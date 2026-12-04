@@ -13,7 +13,7 @@ title                    : "Hang Yu"
 title_separator          : "|"
 name                     : &name "Hang Yu"
 description              : &description "Hang Yu — Assistant Professor of Economics, National School of Development, Peking University. Development economist studying behavioral and implementation constraints in poverty."
-url                      : https://econhangyu.github.io
+url                      : https://econhangyu.com
 baseurl                  : ""
 repository               : "econhangyu/econhangyu.github.io"
 
@@ -256,6 +256,16 @@ defaults:
       comments: false
 
 
+
+# These files remain reachable by their existing URLs but are not public listings.
+  - scope:
+      path: "files/working-papers/returns-to-information-in-hiring.pdf"
+    values:
+      sitemap: false
+  - scope:
+      path: "files/working-papers/2025-wp-cyclone-idai.pdf"
+    values:
+      sitemap: false
 
 # Sass/SCSS
 sass:

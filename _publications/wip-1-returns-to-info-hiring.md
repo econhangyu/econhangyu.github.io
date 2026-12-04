@@ -1,7 +1,7 @@
 ---
 title: "Returns to Information in Hiring for Health Service Delivery"
 authors: "James Allen IV, João Manuel, James Riddell IV, Tanya Rosenblat, Dean Yang, Basit Zafar, Hang Yu"
-status: "Fieldwork completed. Funded by International Growth Centre MOZ-25001, 2025–2026"
+status: "Manuscript available upon request. Funded by International Growth Centre MOZ-25001, 2025–2026"
 year: 2025
 category: wip
 sort_order: 2

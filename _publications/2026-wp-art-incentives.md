@@ -13,6 +13,6 @@ registry: https://clinicaltrials.gov/ct2/show/NCT03618511
 registry_label: ClinicalTrials.gov
 registry2: https://doi.org/10.1257/rct.3184-2.0
 registry2_label: AEA registry
-description: "In a multi-arm RCT with over 800 newly diagnosed HIV patients in Mozambique, incentives alone raised antiretroviral therapy adherence by 10.6 percentage points, but pairing them with reminders — which reduce inattention and imperfect recall of payment eligibility — raised adherence by 24.3 percentage points. Pharmacy refill-timing data validate a model in which inattention and imperfect memory dampen incentive effectiveness. The results show that demand-side behavioral frictions go beyond static beliefs: dynamic constraints on attention and memory shape everyday health decisions."
+description: "Why do financial incentives sometimes fall short, and how can they be made more effective? In a randomized trial with 821 HIV patients in Mozambique, adding reminder calls to refill incentives increased the share achieving at least 95 percent medication coverage by 14.7 percentage points relative to incentives alone, at the same promised reward. The combined treatment raised this share by 23.3 percentage points relative to standard care. A model explains how missed doses can leave extra pills that mislead patients about reward eligibility when deadlines are imperfectly remembered. Refill-timing patterns provide suggestive evidence consistent with this mechanism. The findings highlight communication as an important part of incentive design."
 image: /images/papers/art.jpg
 ---
