@@ -616,10 +616,12 @@ html[data-theme="dark"] .report-page .page__content h2:first-of-type {
 
 /* Full-width research figures retain their aspect ratio. */
 .pub-figure {
+  display: block;
   margin: 1em 0 0;
 }
 .pub-figure a {
   display: block;
+  width: 100%;
 }
 .pub-figure img {
   display: block;
