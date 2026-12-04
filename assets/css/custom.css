@@ -613,3 +613,17 @@ html[data-theme="dark"] .page__content .footnotes { color: #ccc; }
 html[data-theme="dark"] .report-page .page__content h2:first-of-type {
   border-bottom-color: #888;
 }
+
+/* Full-width research figures retain their aspect ratio. */
+.pub-figure {
+  margin: 1em 0 0;
+}
+.pub-figure a {
+  display: block;
+}
+.pub-figure img {
+  display: block;
+  width: 100%;
+  max-width: 100%;
+  height: auto;
+}
